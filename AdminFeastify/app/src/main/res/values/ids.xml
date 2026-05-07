@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="textView6" type="id" />
+    <item name="editTextName" type="id" />
+    <item name="editTextTextEmailAddress" type="id" />
+    <item name="editTextTextPassword" type="id" />
+    <item name="textView7" type="id" />
+    <item name="signUpBtn" type="id" />
+    <item name="imageView3" type="id" />
+</resources>
